@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Leelawati Dental Clinic - Expert dental care by Dr. Akash Yadav & Dr. Shikha Yadav. 20+ years experience. Implants, cosmetic dentistry, orthodontics.">
+    <meta name="keywords" content="Dental Clinic, Implants, Cosmetic Dentistry, Root Canal, Teeth Whitening">
+    <meta property="og:title" content="Leelawati Dental Clinic | Expert Dental Care">
+    <meta property="og:description" content="Transform your smile with expert dental care. 20+ years experience.">
+    <meta property="og:type" content="website">
+    <title>Leelawati Dental Clinic | Dr. Akash Yadav & Dr. Shikha Yadav</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Modern Navigation Bar -->
+    <nav class="top-nav">
+        <div class="nav-container">
+            <!-- Logo -->
+            <a href="#" class="nav-logo">
+                <div class="nav-logo-icon">
+                    <i class="fas fa-tooth"></i>
+                </div>
+                <div class="nav-logo-text">
+                    Leelawati
+                    <span>Dental Clinic</span>
+                </div>
+            </a>
+
+            <!-- Nav Links -->
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li>
+                    <a href="#services">Treatments <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="#services">Root Canal Treatment</a>
+                        <a href="#services">Dental Implants</a>
+                        <a href="#services">Teeth Whitening</a>
+                        <a href="#services">Braces & Aligners</a>
+                        <a href="#services">Smile Makeover</a>
+                        <a href="#services">Teeth Fillings</a>
+                    </div>
+                </li>
+                <li><a href="#about">Blogs</a></li>
+                <li>
+                    <a href="#testimonials">Testimonials <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="#testimonials">Patient Reviews</a>
+                        <a href="#testimonials">Video Testimonials</a>
+                        <a href="#testimonials">Before & After</a>
+                    </div>
+                </li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+
+            <!-- Right Side: Phone + CTA -->
+            <div class="nav-right">
+                <a href="tel:+917800006343" class="nav-phone">
+                    <div class="phone-icon-wrap">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <div class="phone-text">
+                        <span class="phone-label">Call Us:</span>
+                        <span class="phone-number">+91-9450975382</span>
+                    </div>
+                </a>
+                <a href="#contact" class="btn-appointment">Book Appointment</a>
+                <div class="mobile-toggle" onclick="toggleMobileNav()">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+        <ul>
+            <li><a href="#home" onclick="toggleMobileNav()">Home</a></li>
+            <li><a href="#about" onclick="toggleMobileNav()">About Us</a></li>
+            <li><a href="#services" onclick="toggleMobileNav()">Treatments</a></li>
+            <li><a href="#about" onclick="toggleMobileNav()">Blogs</a></li>
+            <li><a href="#testimonials" onclick="toggleMobileNav()">Testimonials</a></li>
+            <li><a href="#contact" onclick="toggleMobileNav()">Contact Us</a></li>
+        </ul>
+        <a href="#contact" class="btn-primary mobile-cta" onclick="toggleMobileNav()">
+            <i class="fas fa-calendar-check"></i> Book Appointment
+        </a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content fade-in">
+                <h1>Your Perfect Smile <span>Starts Here</span></h1>
+                <p>Experience world-class dental care with Dr. Akash Yadav & Dr. Shikha Yadav at Leelawati Dental
+                    Clinic. With over 20 years of combined expertise, we transform smiles and build lasting
+                    relationships with our patients.</p>
+
+                <div class="hero-badges">
+                    <div class="badge">
+                        <i class="fas fa-star"></i>
+                        <span>5-Star Rated on Google</span>
+                    </div>
+                    <div class="badge">
+                        <i class="fas fa-certificate"></i>
+                        <span>20+ Years Experience</span>
+                    </div>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-primary">
+                        <i class="fas fa-calendar-check"></i>
+                        Book Appointment
+                    </a>
+                    <a href="#services" class="btn-secondary">
+                        Our Services
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image fade-in">
+                <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&h=500&fit=crop"
+                    alt="Dental Clinic">
+                <div class="floating-card card-1">
+                    <div class="float-icon"><i class="fas fa-user-md"></i></div>
+                    <div>
+                        <strong>15,000+</strong>
+                        Happy Patients
+                    </div>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="float-icon"><i class="fas fa-award"></i></div>
+                    <div>
+                        <strong>Expert Team</strong>
+                        Specialized Care
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Bar -->
+    <div class="info-bar">
+        <div class="info-container">
+            <div class="info-item">
+                <i class="far fa-clock"></i>
+                <div>
+                    <strong>Opening Hours</strong>
+                    <span>Mon - Sun: 9:00 AM - 9:00 PM</span>
+                </div>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-phone-alt"></i>
+                <div>
+                    <strong>Emergency Contact</strong>
+                    <span>+91-7800006343</span>
+                </div>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                    <strong>Visit Us</strong>
+                    <span>Your Clinic Address, City</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="about-images fade-in">
+                <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&h=500&fit=crop"
+                    alt="Dental Treatment" class="main-img">
+                <div class="experience-badge">
+                    <div class="years">20+</div>
+                    <div class="text">Years of<br>Excellence</div>
+                </div>
+            </div>
+            <div class="about-content fade-in">
+                <span class="section-tag">About Our Clinic</span>
+                <h2>Commitment to Your <span>Smile's Health</span> & Beauty</h2>
+                <p>Welcome to <strong>Leelawati Dental Clinic</strong>, a trusted name in advanced dental care. Led by
+                    Dr. Akash Yadav and Dr. Shikha Yadav, our clinic combines clinical excellence with a warm,
+                    patient-centered approach.</p>
+                <p>We specialize in <strong>cosmetic dentistry, dental implants, root canal treatments, smile
+                        makeovers</strong>, and <strong>full mouth rehabilitation</strong>. Equipped with the latest
+                    technology including digital X-rays and advanced sterilization protocols, we ensure every treatment
+                    is precise, safe, and comfortable.</p>
+                <p>Our mission is simple — to give you a healthy, beautiful smile that lasts a lifetime, in an
+                    environment where you feel completely at ease.</p>
+
+                <div class="stats">
+                    <div class="stat-item">
+                        <div class="number">20+</div>
+                        <div class="label">Years Experience</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="number">15K+</div>
+                        <div class="label">Happy Patients</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="number">100%</div>
+                        <div class="label">Satisfaction Rate</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="number">50+</div>
+                        <div class="label">Smile Makeovers</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section class="doctors" id="doctors">
+        <div class="section-header fade-in">
+            <span class="section-tag">Our Doctors</span>
+            <h2>Meet Our Expert Dental Team</h2>
+            <p>Highly skilled, compassionate, and dedicated to your oral health</p>
+        </div>
+        <div class="doctors-grid">
+            <div class="doctor-card fade-in">
+                <div class="doctor-img">
+                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=500&fit=crop"
+                        alt="Dr. Akash Yadav">
+                </div>
+                <div class="doctor-info">
+                    <h3>Dr. Akash Yadav</h3>
+                    <span class="title">Senior Dental Surgeon & Implantologist</span>
+                    <p>Dr. Akash brings over 20 years of expertise in advanced dental surgery, implantology, and full
+                        mouth rehabilitation. His gentle approach and precision have earned him the trust of thousands
+                        of patients at Leelawati Dental Clinic.</p>
+                    <div class="doctor-meta">
+                        <span><i class="fas fa-graduation-cap"></i> MDS - Oral & Maxillofacial Surgery</span>
+                        <span><i class="fas fa-certificate"></i> Fellowship in Advanced Implantology</span>
+                        <span><i class="fas fa-id-card"></i> Reg. No. A-XXXXX</span>
+                        <span><i class="fas fa-tooth"></i> Specialist in Implants & Surgery</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="doctor-card fade-in">
+                <div class="doctor-img">
+                    <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=500&fit=crop"
+                        alt="Dr. Shikha Yadav">
+                </div>
+                <div class="doctor-info">
+                    <h3>Dr. Shikha Yadav</h3>
+                    <span class="title">Cosmetic Dentist & Orthodontist</span>
+                    <p>Dr. Shikha is passionate about creating beautiful smiles. With specialized training in cosmetic
+                        dentistry and orthodontics, she transforms smiles using the latest techniques in veneers,
+                        aligners, and teeth whitening at Leelawati Dental Clinic.</p>
+                    <div class="doctor-meta">
+                        <span><i class="fas fa-graduation-cap"></i> MDS - Conservative Dentistry</span>
+                        <span><i class="fas fa-certificate"></i> Certified Invisalign Provider</span>
+                        <span><i class="fas fa-id-card"></i> Reg. No. A-XXXXX</span>
+                        <span><i class="fas fa-magic"></i> Specialist in Smile Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-header fade-in">
+            <span class="section-tag">Our Treatments</span>
+            <h2>Comprehensive Dental Care for Every Smile</h2>
+            <p>From routine checkups to advanced procedures, we offer a full spectrum of dental services</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card fade-in">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=400&h=250&fit=crop"
+                        alt="Root Canal">
+                </div>
+                <div class="service-content">
+                    <div class="service-icon"><i class="fas fa-tooth"></i></div>
+                    <h3>Root Canal Treatment</h3>
+                    <p>Pain-free root canal therapy using advanced techniques to save your natural tooth and eliminate
+                        infection with precision and care.</p>
+                </div>
+            </div>
+
+            <div class="service-card fade-in">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=400&h=250&fit=crop"
+                        alt="Dental Implants">
+                </div>
+                <div class="service-content">
+                    <div class="service-icon"><i class="fas fa-cube"></i></div>
+                    <h3>Dental Implants</h3>
+                    <p>Permanent tooth replacement solutions using premium-quality implants that look, feel, and
+                        function exactly like natural teeth.</p>
+                </div>
+            </div>
+
+            <div class="service-card fade-in">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=400&h=250&fit=crop"
+                        alt="Teeth Whitening">
+                </div>
+                <div class="service-content">
+                    <div class="service-icon"><i class="fas fa-magic"></i></div>
+                    <h3>Teeth Whitening</h3>
+                    <p>Professional whitening treatments that safely brighten your smile by several shades, boosting
+                        your confidence instantly.</p>
+                </div>
+            </div>
+
+            <div class="service-card fade-in">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?w=400&h=250&fit=crop"
+                        alt="Braces">
+                </div>
+                <div class="service-content">
+                    <div class="service-icon"><i class="fas fa-align-center"></i></div>
+                    <h3>Braces & Aligners</h3>
+                    <p>Straighten your teeth with traditional braces or invisible aligners. Customized orthodontic
+                        solutions for all ages.</p>
+                </div>
+            </div>
+
+            <div class="service-card fade-in">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=400&h=250&fit=crop"
+                        alt="Fillings">
+                </div>
+                <div class="service-content">
+                    <div class="service-icon"><i class="fas fa-fill-drip"></i></div>
+                    <h3>Teeth Fillings</h3>
+                    <p>Tooth-colored composite fillings that restore decayed or damaged teeth while maintaining a
+                        completely natural appearance.</p>
+                </div>
+            </div>
+
+            <div class="service-card fade-in">
+                <div class="service-img">
+                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=400&h=250&fit=crop"
+                        alt="Smile Makeover">
+                </div>
+                <div class="service-content">
+                    <div class="service-icon"><i class="fas fa-smile"></i></div>
+                    <h3>Smile Makeover</h3>
+                    <p>Complete smile transformations combining veneers, whitening, and contouring to create your dream
+                        smile.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us" id="why-us">
+        <div class="section-header fade-in">
+            <span class="section-tag">Why Choose Us</span>
+            <h2>Why Leelawati Dental Clinic?</h2>
+            <p>We go above and beyond to deliver exceptional dental care</p>
+        </div>
+        <div class="why-container">
+            <div class="why-image fade-in">
+                <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&h=500&fit=crop"
+                    alt="Modern Clinic">
+            </div>
+            <div class="features-list fade-in">
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-user-md"></i></div>
+                    <div class="feature-text">
+                        <h3>Expert Dental Team</h3>
+                        <p>Led by two highly qualified dentists with 20+ years of combined experience, ensuring you
+                            receive specialized, expert-level care for every treatment at Leelawati Dental Clinic.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-rupee-sign"></i></div>
+                    <div class="feature-text">
+                        <h3>Cost-Effective Care</h3>
+                        <p>We believe quality dental care should be accessible. Our transparent pricing and flexible
+                            payment options ensure you get the best value without hidden costs.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-shield-virus"></i></div>
+                    <div class="feature-text">
+                        <h3>Safety & Hygiene</h3>
+                        <p>We follow strict international sterilization protocols. Every instrument is autoclaved, and
+                            our clinic maintains the highest standards of cleanliness and infection control.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-heart"></i></div>
+                    <div class="feature-text">
+                        <h3>Patient-First Approach</h3>
+                        <p>Your comfort is our priority. From painless injections to anxiety-free treatments, we ensure
+                            every visit is relaxed, pleasant, and tailored to your needs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-header fade-in">
+            <span class="section-tag">Testimonials</span>
+            <h2>What Our Patients Say</h2>
+            <p>Real stories from real smiles we've transformed</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card fade-in">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">Dr. Akash did my dental implant at Leelawati Dental Clinic and the entire
+                    experience was seamless. No pain, perfect fit, and it looks completely natural. Highly recommend!
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">RK</div>
+                    <div class="author-info">
+                        <h4>Rahul Kumar</h4>
+                        <span>Dental Implant Patient</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card fade-in">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">Dr. Shikha transformed my smile with veneers and whitening. I can't stop
+                    smiling! Leelawati Dental Clinic is modern, staff is friendly, and the results exceeded my
+                    expectations.</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">PS</div>
+                    <div class="author-info">
+                        <h4>Priya Sharma</h4>
+                        <span>Smile Makeover Patient</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card fade-in">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">Best dental clinic in the city! My root canal was completely painless. The
+                    doctors explain everything clearly and the hygiene standards are top-notch. Truly professional!</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">AV</div>
+                    <div class="author-info">
+                        <h4>Amit Verma</h4>
+                        <span>Root Canal Patient</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-info fade-in">
+                <span class="section-tag"
+                    style="background: rgba(255,255,255,0.1); color: var(--white); border: 1px solid rgba(255,255,255,0.15);">Get
+                    In Touch</span>
+                <h2>Book Your Appointment Today</h2>
+                <p>Ready to transform your smile? Schedule a consultation with Dr. Akash Yadav or Dr. Shikha Yadav at
+                    Leelawati Dental Clinic. We look forward to welcoming you.</p>
+
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Clinic Address</strong>
+                            <span>123 Main Road, Near City Center, Your City - 000000</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <strong>Phone Number</strong>
+                            <span>+91-9450975382</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Email</strong>
+                            <span>contact@leelawatidental.com</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="far fa-clock"></i>
+                        <div>
+                            <strong>Working Hours</strong>
+                            <span>Mon - Sun: 9:00 AM - 9:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form fade-in">
+                <form id="appointmentForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Select Service *</label>
+                        <select id="service" name="service" required>
+                            <option value="">Choose a treatment...</option>
+                            <option value="general">General Checkup</option>
+                            <option value="rootcanal">Root Canal Treatment</option>
+                            <option value="implants">Dental Implants</option>
+                            <option value="whitening">Teeth Whitening</option>
+                            <option value="braces">Braces / Aligners</option>
+                            <option value="makeover">Smile Makeover</option>
+                            <option value="extraction">Teeth Extraction</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="appointmentDate">Preferred Date *</label>
+                        <input type="date" id="appointmentDate" name="appointmentDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message (Optional)</label>
+                        <textarea id="message" name="message"
+                            placeholder="Tell us about your dental concerns..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
+                        <i class="fas fa-paper-plane"></i>
+                        Request Appointment
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-tooth"></i>
+                Leelawati Dental Clinic
+            </div>
+            <p class="footer-desc">Creating beautiful smiles with care and precision since 2004. Your trusted dental
+                care partner for over 20 years.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+                <a href="#"><i class="fab fa-google"></i></a>
+            </div>
+            <div class="copyright">
+                Leelawati Dental Clinic. All Rights Reserved. | Designed with <i class="fas fa-heart"
+                    style="color: #ef4444;"></i> for Dr. Akash Yadav & Dr. Shikha Yadav
+            </div>
+        </div>
+    </footer>
+    
+    <!-- whatsapp-float -->
+    <a href="https://wa.me/09450975382?text=Hello%20I%20want%20to%20book%20an%20appointment" class="whatsapp-float"
+        target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Add auto popup: “Need help? Chat on WhatsApp” -->
+
+    <div class="whatsapp-popup" id="whatsappPopup">
+  <div class="popup-content">
+    <p>Need help? Chat with us on WhatsApp 👋</p>
+    <a href="https://wa.me/09450975382?text=Hello%20I%20want%20to%20book%20an%20appointment" target="_blank">
+      Chat Now
+    </a>
+  </div>
+  <span class="popup-close" onclick="closeWhatsAppPopup()">×</span>
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
